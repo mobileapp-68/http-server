@@ -1,8 +1,8 @@
-import 'package:server/server.dart';
+import 'package:http_server/http_server.dart';
 import 'package:test/test.dart';
 
 void main() {
   test('sum', () {
-    expect(sum(6, 7), 13);
+    expect(sum(1, 2), 3);
   });
 }
